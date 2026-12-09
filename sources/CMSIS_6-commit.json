@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "0de7d9444cd869a73a2226d450e37e27d5826891",
+    "node_id": "C_kwDOJG-o-doAKDBkZTdkOTQ0NGNkODY5YTczYTIyMjZkNDUwZTM3ZTI3ZDU4MjY4OTE",
+    "commit": {
+      "author": {
+        "name": "pamirmundt",
+        "email": "10281798+pamirmundt@users.noreply.github.com",
+        "date": "2026-12-07T13:54:23Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-07T13:54:23Z"
+      },
+      "message": "CMSIS-RTOS2: Fix SysTick priority configuration (#352)\n\n`OS_Tick_Setup()` uses bitwise OR to set the SysTick priority on Armv6-M\nand Armv8-M Baseline. Previously set bits can survive when a custom\npriority is applied.\n\nReplace the SysTick priority field in `SHPR[1]` while preserving the\nother fields, including PendSV's priority.",
+      "tree": {
+        "sha": "a31a887e639dbf8518c913481546b7e80fbc4850",
+        "url": "https://api.github.com/repos/ARM-software/CMSIS_6/git/trees/a31a887e639dbf8518c913481546b7e80fbc4850"
+      },
+      "url": "https://api.github.com/repos/ARM-software/CMSIS_6/git/commits/0de7d9444cd869a73a2226d450e37e27d5826891",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrFrqPCRC1aQ7uu5UhlAAAlvoQAJKQGJzS170qbHaylm9hm83q\n/0mac7KyMna7ENJ3SvXPYCVthVppavFgvEtqwhuKpES5ni8EcmxVOUdMCLyiFuKk\n2vU/qVFq9XZGv98CX0y6gkx2dIx/2Co+Mk5TpCKOVZob0BYoSk7PrBMKBkg5OjYe\nl7bD41+PA69cb5YHluUnf9iquaqEfN0oMWyTpf5or2Jokn4QNU6GS4if1V12E9Yo\nk3srN+p0vkggprSlh1x9pG/FvIuNafXWcT9S9fud/wuOrWRlFrP2iZ+f1mCWyapE\nJz9k2pVdihmLLNrH96WLc8fA+6XmRv4iZ6Imm+/nXaPsCcBSUtbY+5xbEaNbH8ew\nvWWRew8FyWGJt3fPbbpUmZX79aarhT9WVYZXArjLvWG5muPJp2FTQ0qpAlB+1lzR\nzgqvd7JBWpShe7M7gAhK+SC+90piN2/AJouWlFZKE8ao+Fy1K/fjhFp0znfjfgEd\ni/Y/EOlS54KCn1ebWJJEo7fMmkJ/4q9VXdc8pHw+Lyr8mGZrW8etSHOfJbTn27EC\nLQKTt2y30vmlE/iOLGiJbZpTRTPNGJLVoZmzspWAJoGKxhK5Ix/AMUIBZkhL8KIc\nO17B6AWu+tzsM5gt/WtptVUZQ2kuSPM10yvCaMwBf6BVhqYHaooKXL7Hvv+3tQU8\nH3y1JIqBjan/bMMI6vqK\n=7Hq7\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a31a887e639dbf8518c913481546b7e80fbc4850\nparent 98a0748a8e3dc6eed242653f3c9e08e3b561b879\nauthor pamirmundt <10281798+pamirmundt@users.noreply.github.com> 1796651663 +0300\ncommitter GitHub <noreply@github.com> 1796651663 +0100\n\nCMSIS-RTOS2: Fix SysTick priority configuration (#352)\n\n`OS_Tick_Setup()` uses bitwise OR to set the SysTick priority on Armv6-M\nand Armv8-M Baseline. Previously set bits can survive when a custom\npriority is applied.\n\nReplace the SysTick priority field in `SHPR[1]` while preserving the\nother fields, including PendSV's priority.",
+        "verified_at": "2026-12-07T13:54:23Z"
+      }
+    },
+    "url": "https://api.github.com/repos/ARM-software/CMSIS_6/commits/0de7d9444cd869a73a2226d450e37e27d5826891",
+    "html_url": "https://github.com/ARM-software/CMSIS_6/commit/0de7d9444cd869a73a2226d450e37e27d5826891",
+    "comments_url": "https://api.github.com/repos/ARM-software/CMSIS_6/commits/0de7d9444cd869a73a2226d450e37e27d5826891/comments",
+    "author": {
+      "login": "pamirmundt",
+      "id": 10281798,
+      "node_id": "MDQ6VXNlcjEwMjgxNzk4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10281798?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/pamirmundt",
+      "html_url": "https://github.com/pamirmundt",
+      "followers_url": "https://api.github.com/users/pamirmundt/followers",
+      "following_url": "https://api.github.com/users/pamirmundt/following{/other_user}",
+      "gists_url": "https://api.github.com/users/pamirmundt/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/pamirmundt/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/pamirmundt/subscriptions",
+      "organizations_url": "https://api.github.com/users/pamirmundt/orgs",
+      "repos_url": "https://api.github.com/users/pamirmundt/repos",
+      "events_url": "https://api.github.com/users/pamirmundt/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/pamirmundt/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "98a0748a8e3dc6eed242653f3c9e08e3b561b879",
+        "url": "https://api.github.com/repos/ARM-software/CMSIS_6/commits/98a0748a8e3dc6eed242653f3c9e08e3b561b879",
+        "html_url": "https://github.com/ARM-software/CMSIS_6/commit/98a0748a8e3dc6eed242653f3c9e08e3b561b879"
+      }
+    ]
+  }
+]

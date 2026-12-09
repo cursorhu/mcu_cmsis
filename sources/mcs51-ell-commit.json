@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "745f2b7df179248f12ffea24230a53e1ea628034",
+    "node_id": "C_kwDOFEgiTNoAKDc0NWYyYjdkZjE3OTI0OGYxMmZmZWEyNDIzMGE1M2UxZWE2MjgwMzQ",
+    "commit": {
+      "author": {
+        "name": "Chao Liu",
+        "email": "chao.liu.zevorn@gmail.com",
+        "date": "2026-08-23T14:29:48Z"
+      },
+      "committer": {
+        "name": "Chao Liu",
+        "email": "chao.liu.zevorn@gmail.com",
+        "date": "2026-08-23T14:30:08Z"
+      },
+      "message": "更新 README 双语文档\n\nSigned-off-by: Chao Liu <chao.liu.zevorn@gmail.com>",
+      "tree": {
+        "sha": "1e0976e42eac1db9c2f1c7e89e0afb76bff15c30",
+        "url": "https://api.github.com/repos/gevico/mcs51-ell/git/trees/1e0976e42eac1db9c2f1c7e89e0afb76bff15c30"
+      },
+      "url": "https://api.github.com/repos/gevico/mcs51-ell/git/commits/745f2b7df179248f12ffea24230a53e1ea628034",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/gevico/mcs51-ell/commits/745f2b7df179248f12ffea24230a53e1ea628034",
+    "html_url": "https://github.com/gevico/mcs51-ell/commit/745f2b7df179248f12ffea24230a53e1ea628034",
+    "comments_url": "https://api.github.com/repos/gevico/mcs51-ell/commits/745f2b7df179248f12ffea24230a53e1ea628034/comments",
+    "author": {
+      "login": "zevorn",
+      "id": 62325246,
+      "node_id": "MDQ6VXNlcjYyMzI1MjQ2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62325246?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zevorn",
+      "html_url": "https://github.com/zevorn",
+      "followers_url": "https://api.github.com/users/zevorn/followers",
+      "following_url": "https://api.github.com/users/zevorn/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zevorn/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zevorn/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zevorn/subscriptions",
+      "organizations_url": "https://api.github.com/users/zevorn/orgs",
+      "repos_url": "https://api.github.com/users/zevorn/repos",
+      "events_url": "https://api.github.com/users/zevorn/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zevorn/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "zevorn",
+      "id": 62325246,
+      "node_id": "MDQ6VXNlcjYyMzI1MjQ2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62325246?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zevorn",
+      "html_url": "https://github.com/zevorn",
+      "followers_url": "https://api.github.com/users/zevorn/followers",
+      "following_url": "https://api.github.com/users/zevorn/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zevorn/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zevorn/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zevorn/subscriptions",
+      "organizations_url": "https://api.github.com/users/zevorn/orgs",
+      "repos_url": "https://api.github.com/users/zevorn/repos",
+      "events_url": "https://api.github.com/users/zevorn/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zevorn/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4d89cf4c4189caff99928e4928de3ebf20b75ed1",
+        "url": "https://api.github.com/repos/gevico/mcs51-ell/commits/4d89cf4c4189caff99928e4928de3ebf20b75ed1",
+        "html_url": "https://github.com/gevico/mcs51-ell/commit/4d89cf4c4189caff99928e4928de3ebf20b75ed1"
+      }
+    ]
+  }
+]

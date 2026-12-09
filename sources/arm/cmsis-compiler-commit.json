@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "eba29814ecc8704a6730906318a819f894b897a5",
+    "node_id": "C_kwDOIn3HLdoAKGViYTI5ODE0ZWNjODcwNGE2NzMwOTA2MzE4YTgxOWY4OTRiODk3YTU",
+    "commit": {
+      "author": {
+        "name": "Ashish Mahanth",
+        "email": "ashish.mahanth@microchip.com",
+        "date": "2026-11-18T11:38:45Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-18T11:38:45Z"
+      },
+      "message": "XC: add CORE component support for Microchip MPLAB XC32 (#92)\n\n## Summary\nAdds Microchip XC32 support to `CMSIS-Compiler:CORE` by reusing the GCC retarget source. Without it, XC builds fail with `component 'CMSIS-Compiler:CORE' not found`.\n\n## Changes\n- **pdsc:** new `GCC+XC CortexDevice` condition, used for the `CORE` component only. The OS Interface stays GCC-only (musl doesn't use the newlib lock hooks).\n- **`gcc/retarget_syscalls.c`:** for `__XC32` (XC32 uses musl, not newlib):\n- **include `<sys/stat.h>`:** `_fstat()` uses `struct stat`. newlib pulls this header in through `<fcntl.h>`, musl doesn't, so the file failed to compile.\n- **map `_write`/`_read` to `write`/`read`:** musl's stdio calls `write()`/`read()` directly, while newlib calls `_write()`/`_read()`.\nWithout the mapping, the build succeeds but `printf` goes to XC32's default `_mon_putc()` instead of `stdout_putchar()`, so nothing reaches the UART.\n- **exclude `_sbrk_r`:** it uses `struct _reent`, which exists only in newlib, so it doesn't compile with musl. XC32 provides its own `_sbrk()` for the heap.\n\nNo change for GCC.\n\nSigned-off-by: ashish-mahanth <ashish.mahanth@microchip.com>",
+      "tree": {
+        "sha": "f22c1f6798c33607d2d8d2369ef24f231104f1bd",
+        "url": "https://api.github.com/repos/ARM-software/CMSIS-Compiler/git/trees/f22c1f6798c33607d2d8d2369ef24f231104f1bd"
+      },
+      "url": "https://api.github.com/repos/ARM-software/CMSIS-Compiler/git/commits/eba29814ecc8704a6730906318a819f894b897a5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/Y5FCRC1aQ7uu5UhlAAADDUQAAXVbHFu3krR5HWK8gu06OCb\nIkqkfYBbdo/EvPfPHPv2l/TGg9bUSwrtYvGKy4EFqqt72caq++IvIveICNTQ9zyn\nj2B7c09pfLaB2Ka9PkcrJIp0uwI4XXNEsF8I8Ks526MV856lVDlVZ45Rc7LPLB9f\nYiWnJX8BdnfUqylrXArLYhIChvoASSWCBf+SIelbp9zb3NXqrCIuALuCGlbfIKc5\nzRaoXlLrwcAQ0igIhoU42isPjMTtF/fKzc1SgmapURi5fdWuIUS++gWeqP6J/BR4\n5MB//PX87tqoR0Yb5hejdxDrp2ArI7gNO1vHzx68Ld+oYo/SIoK52DElM+lTVzNo\nmz0vaLqNkshI3/IDrRk8B1XmzYt1DxO/91eje5NFM8EZNcEeqm6NIrpSyE8Ua9Ld\npoB2xBER38HP+oYvC5RDRSsWeakOlfibX2iTZSzkgAc47MQ4Pp5eM3+7fTHii1GD\nir24X7iTLvjwXiqiHLqQ3Zb7Oe8F7VY5flpQq62pmEEJU9otOsEIamddoupPdQ4b\n7q3kqw/Lv1fSVIFhltcU9bG2BloKoG1rnBBE86860+mxTbpTbAOSGbc/YuM2+kME\nv2LpUXZDrL5ssXsxsJeQ7HMOJ0QobbtUIT3/PZSzGRmrlbBQgz4cNMApNzFoIu4N\n3VjAxY7LHyFa12i6jik6\n=8n02\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f22c1f6798c33607d2d8d2369ef24f231104f1bd\nparent 35d15345c4bc935a0ec7dfaa8981a7530d4c5936\nauthor Ashish Mahanth <ashish.mahanth@microchip.com> 1795001925 +0530\ncommitter GitHub <noreply@github.com> 1795001925 +0100\n\nXC: add CORE component support for Microchip MPLAB XC32 (#92)\n\n## Summary\nAdds Microchip XC32 support to `CMSIS-Compiler:CORE` by reusing the GCC retarget source. Without it, XC builds fail with `component 'CMSIS-Compiler:CORE' not found`.\n\n## Changes\n- **pdsc:** new `GCC+XC CortexDevice` condition, used for the `CORE` component only. The OS Interface stays GCC-only (musl doesn't use the newlib lock hooks).\n- **`gcc/retarget_syscalls.c`:** for `__XC32` (XC32 uses musl, not newlib):\n- **include `<sys/stat.h>`:** `_fstat()` uses `struct stat`. newlib pulls this header in through `<fcntl.h>`, musl doesn't, so the file failed to compile.\n- **map `_write`/`_read` to `write`/`read`:** musl's stdio calls `write()`/`read()` directly, while newlib calls `_write()`/`_read()`.\nWithout the mapping, the build succeeds but `printf` goes to XC32's default `_mon_putc()` instead of `stdout_putchar()`, so nothing reaches the UART.\n- **exclude `_sbrk_r`:** it uses `struct _reent`, which exists only in newlib, so it doesn't compile with musl. XC32 provides its own `_sbrk()` for the heap.\n\nNo change for GCC.\n\nSigned-off-by: ashish-mahanth <ashish.mahanth@microchip.com>",
+        "verified_at": "2026-11-18T11:38:45Z"
+      }
+    },
+    "url": "https://api.github.com/repos/ARM-software/CMSIS-Compiler/commits/eba29814ecc8704a6730906318a819f894b897a5",
+    "html_url": "https://github.com/ARM-software/CMSIS-Compiler/commit/eba29814ecc8704a6730906318a819f894b897a5",
+    "comments_url": "https://api.github.com/repos/ARM-software/CMSIS-Compiler/commits/eba29814ecc8704a6730906318a819f894b897a5/comments",
+    "author": {
+      "login": "ashish-mahanth",
+      "id": 245341941,
+      "node_id": "U_kgDODp-e9Q",
+      "avatar_url": "https://avatars.githubusercontent.com/u/245341941?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ashish-mahanth",
+      "html_url": "https://github.com/ashish-mahanth",
+      "followers_url": "https://api.github.com/users/ashish-mahanth/followers",
+      "following_url": "https://api.github.com/users/ashish-mahanth/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ashish-mahanth/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ashish-mahanth/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ashish-mahanth/subscriptions",
+      "organizations_url": "https://api.github.com/users/ashish-mahanth/orgs",
+      "repos_url": "https://api.github.com/users/ashish-mahanth/repos",
+      "events_url": "https://api.github.com/users/ashish-mahanth/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ashish-mahanth/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "35d15345c4bc935a0ec7dfaa8981a7530d4c5936",
+        "url": "https://api.github.com/repos/ARM-software/CMSIS-Compiler/commits/35d15345c4bc935a0ec7dfaa8981a7530d4c5936",
+        "html_url": "https://github.com/ARM-software/CMSIS-Compiler/commit/35d15345c4bc935a0ec7dfaa8981a7530d4c5936"
+      }
+    ]
+  }
+]
